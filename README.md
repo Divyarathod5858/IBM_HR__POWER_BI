@@ -1,4 +1,3 @@
-Here is a final GitHub-ready Executive Summary that includes the problem statement, solution approach, dashboard development, key insights, and business value based on both dashboard images.
 
 ### HR Analytics Dashboard – Executive Summary
 
