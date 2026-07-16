@@ -70,5 +70,5 @@ The dashboard consolidates multiple HR metrics into a single interactive reporti
 
 By combining exploratory analysis from the initial dashboard with the refined design of the final dashboard, this project demonstrates practical skills in Power BI, data modeling, DAX, and business intelligence reporting. The final solution delivers a clear, professional view of workforce performance and serves as a strong portfolio project for HR and data analytics roles.
 
-screenshort:- https://github.com/Divyarathod5858/IBM_HR__POWER_BI/blob/main/IBM_DASHBORD1.png
-https://github.com/Divyarathod5858/IBM_HR__POWER_BI/blob/main/IBM_DASHBORD_2.png
+screenshort:-![Dashboard preview](https://github.com/Divyarathod5858/IBM_HR__POWER_BI/blob/main/IBM_DASHBORD1.png)
+![Dashboard preview](https://github.com/Divyarathod5858/IBM_HR__POWER_BI/blob/main/IBM_DASHBORD_2.png)
